@@ -9,7 +9,9 @@ Test from the user perspective, which is the only way to ensure an exceptional u
 
 Optimize your UX via test-results reporting that provides data from the user's point of view.Test the same application that users are using, without modifying the application under test or jail-breaking the underlying OS.Achieve greater coverage of the user journey and test what the user actually sees.![user_centeric](https://www.testplant.com/wp-content/uploads/2017/08/unnamed.png)
 
-Productive.
+## Productive.
+***
+
 ***
 
 Boost time to market and increase efficiency.
