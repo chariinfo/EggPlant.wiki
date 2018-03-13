@@ -12,16 +12,14 @@ Optimize your UX via test-results reporting that provides data from the user's p
 ## Productive.
 ***
 
-***
-
 Boost time to market and increase efficiency.
 
 Expand automation beyond just test execution using AI, machine learning, and analytics.Take a user-centric approach to testing that’s intuitive, cross-platform, and that covers the entire user journey.Test with robust solutions, without constantly updating your framework.## 
 
 ![Productive](https://www.testplant.com/wp-content/uploads/2017/07/Productive.png)
 
-## Universal.
-***
+## ## Universal.
+## ***
 
 Test any device, operating system, and technology—from mobile to API to mainframe—all with a single test script.
 
